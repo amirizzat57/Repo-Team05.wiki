@@ -159,8 +159,8 @@ Pr001 | 10/10|
 Pr001 | 7/10|
 
 
-
-
+Link youtube :
+https://www.youtube.com/watch?v=w33bxdxP5Ow&feature=youtu.be
 
 
 # PRAK02 (UUM Supervisor Evaluation Form)
@@ -233,3 +233,5 @@ MatricNo | Total_A | Total_B | Total_C | Total_D | Total_E | Total_F | Total_G |
 250990 |10/10 | 9/10 | 2/3 | 10/10 | 0/2 | 2.5/3 | 1/2 | 3.5/4 | 4/4 | 9/10 | 2/2 |53/60=88% |
 
 
+**LINK YOUTUBE : **
+https://www.youtube.com/watch?v=vZaZ6LzgzMU&feature=youtu.be
